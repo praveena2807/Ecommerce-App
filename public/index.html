@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>E-Commerce Store</h1>
+
+        <!-- Register -->
+        <div class="box">
+            <h2>Register</h2>
+            <input type="text" id="registerName" placeholder="Enter Name">
+            <input type="email" id="registerEmail" placeholder="Enter Email">
+            <input type="password" id="registerPassword" placeholder="Enter Password">
+            <button onclick="registerUser()">Register</button>
+        </div>
+
+        <!-- Login -->
+        <div class="box">
+            <h2>Login</h2>
+            <input type="email" id="loginEmail" placeholder="Enter Email">
+            <input type="password" id="loginPassword" placeholder="Enter Password">
+            <button onclick="loginUser()">Login</button>
+        </div>
+
+        <!-- Products -->
+        <div class="box">
+            <h2>Products</h2>
+
+            <div id="productList"></div>
+
+            <h3>Cart</h3>
+            <ul id="cartList"></ul>
+
+            <button onclick="checkout()">Checkout</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
